@@ -2,6 +2,12 @@
 
 A powerful, Go-based technical writing agent built using the **Google Agent Development Kit (ADK)**. This agent specializes in drafting high-quality Google Cloud tutorials, leveraging real-time search and developer documentation to ensure accuracy.
 
+## 🏗️ Architecture
+
+![Solution Architecture](solution_architecture_v2_1778035389025.png)
+
+The system consists of a central **Tutorial Agent** (orchestrated by Gemini 2.5 Flash) that coordinates with specialized tools and sub-agents to research, draft, and publish content.
+
 ---
 
 ## 🌟 Key Features
